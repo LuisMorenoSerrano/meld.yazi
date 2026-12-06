@@ -13,7 +13,13 @@ This plugin is Linux-specific: launching the Meld GUI uses `setsid` to detach it
 
 ## Installation
 
-Install the plugin in Yazi's plugin directory as `meld.yazi` (for example, `~/.config/yazi/plugins/meld.yazi/`).
+Install the plugin with Yazi's package manager:
+
+```sh
+ya pkg add LuisMorenoSerrano/meld
+```
+
+Alternatively, install the plugin manually in Yazi's plugin directory as `meld.yazi` (for example, `~/.config/yazi/plugins/meld.yazi/`).
 
 ## Configuration
 
