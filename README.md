@@ -7,6 +7,10 @@ Compare 2 or 3 files or folders from Yazi using [Meld](https://meldmerge.org/) (
 - [Yazi](https://yazi-rs.github.io/)
 - `meld` for GUI comparisons and/or `tmeld` for terminal comparisons. The corresponding executable must be available in `PATH`.
 
+## Platform support
+
+This plugin is Linux-specific: launching the Meld GUI uses `setsid` to detach it from Yazi.
+
 ## Installation
 
 Install the plugin in Yazi's plugin directory as `meld.yazi` (for example, `~/.config/yazi/plugins/meld.yazi/`).
