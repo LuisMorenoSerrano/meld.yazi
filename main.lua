@@ -1,9 +1,14 @@
 local get_selected_paths = ya.sync(function()
-    local paths = {}
+    local paths, seen = {}, {}
 
-    for _, item in pairs(cx.active.selected) do
-        local u = item.url or item
-        paths[#paths + 1] = tostring(u)
+    for i = 1, #cx.tabs do
+        for _, item in pairs(cx.tabs[i].selected) do
+            local path = tostring(item.url or item)
+            if not seen[path] then
+                paths[#paths + 1] = path
+                seen[path] = true
+            end
+        end
     end
 
     return paths
